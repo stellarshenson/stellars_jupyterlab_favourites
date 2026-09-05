@@ -17,8 +17,8 @@ pip install stellars_jupyterlab_favourites
 
 ### Stellars Metapackages
 
-- **[stellars_jupyterlab_extensions](https://pypi.org/project/stellars_jupyterlab_extensions/)** - All Stellars JupyterLab extensions (18 packages)
-- **[stellars_jupyterlab_fixes](https://pypi.org/project/stellars_jupyterlab_fixes/)** - All Stellars JupyterLab bug fixes (4 packages)
+- **[stellars_jupyterlab_extensions](https://pypi.org/project/stellars_jupyterlab_extensions/)** - All Stellars JupyterLab extensions (39 packages)
+- **[stellars_jupyterlab_fixes](https://pypi.org/project/stellars_jupyterlab_fixes/)** - All Stellars JupyterLab bug fixes (9 packages)
 
 ### Stellars Core
 
@@ -28,6 +28,8 @@ pip install stellars_jupyterlab_favourites
 
 - **[jupyterlab_stellars_darcula_theme](https://github.com/stellarshenson/jupyterlab_stellars_darcula_theme)** - IntelliJ Darcula theme
 - **[jupyterlab_stellars_sublime_theme](https://github.com/stellarshenson/jupyterlab_stellars_sublime_theme)** - Sublime Text Mariana theme
+- **[jupyterlab_galaxalabs_concrete_light_theme](https://github.com/stellarshenson/jupyterlab_galaxalabs_concrete_light_theme)** - Light neutral-gray theme, the light counterpart of Concrete
+- **[jupyterlab_galaxalabs_steel_light_theme](https://github.com/stellarshenson/jupyterlab_galaxalabs_steel_light_theme)** - Light gray-blue theme, the light counterpart of Steel
 
 ### JupyterLab Extensions
 
