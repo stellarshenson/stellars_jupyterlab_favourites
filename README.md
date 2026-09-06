@@ -26,10 +26,10 @@ pip install stellars_jupyterlab_favourites
 
 ### Stellars Themes
 
-- **[jupyterlab_stellars_darcula_theme](https://github.com/stellarshenson/jupyterlab_stellars_darcula_theme)** - IntelliJ Darcula theme
-- **[jupyterlab_stellars_sublime_theme](https://github.com/stellarshenson/jupyterlab_stellars_sublime_theme)** - Sublime Text Mariana theme
-- **[jupyterlab_galaxalabs_concrete_light_theme](https://github.com/stellarshenson/jupyterlab_galaxalabs_concrete_light_theme)** - Light neutral-gray theme, the light counterpart of Concrete
+- **[jupyterlab_galaxalabs_steel_dark_theme](https://github.com/stellarshenson/jupyterlab_galaxalabs_steel_dark_theme)** - Dark gray-blue theme of Sublime Text Mariana lineage
 - **[jupyterlab_galaxalabs_steel_light_theme](https://github.com/stellarshenson/jupyterlab_galaxalabs_steel_light_theme)** - Light gray-blue theme, the light counterpart of Steel
+- **[jupyterlab_galaxalabs_titanium_dark_theme](https://github.com/stellarshenson/jupyterlab_galaxalabs_titanium_dark_theme)** - Dark neutral-gray theme of IntelliJ Darcula lineage
+- **[jupyterlab_galaxalabs_titanium_light_theme](https://github.com/stellarshenson/jupyterlab_galaxalabs_titanium_light_theme)** - Light neutral-gray theme, the light counterpart of Titanium
 
 ### JupyterLab Extensions
 

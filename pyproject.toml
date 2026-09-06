@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "stellars_jupyterlab_favourites"
-version = "1.0.5"
+version = "1.0.6"
 description = "Metapackage aggregating Stellars JupyterLab extensions, fixes, themes, and favourite third-party packages"
 readme = "README.md"
 license = {text = "MIT"}
@@ -33,10 +33,10 @@ dependencies = [
     "nb_venv_kernels",
 
     # Stellars themes
-    "stellars_jupyterlab_darcula_theme",
-    "stellars_jupyterlab_sublime_theme",
-    "galaxalabs_jupyterlab_concrete_light_theme",
+    "galaxalabs_jupyterlab_steel_dark_theme",
     "galaxalabs_jupyterlab_steel_light_theme",
+    "galaxalabs_jupyterlab_titanium_dark_theme",
+    "galaxalabs_jupyterlab_titanium_light_theme",
 
     # JupyterLab extensions
     "jupyterlab-git",
