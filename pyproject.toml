@@ -27,7 +27,6 @@ classifiers = [
 dependencies = [
     # Stellars metapackages
     "stellars_jupyterlab_extensions",
-    "stellars_jupyterlab_fixes",
 
     # Stellars core
     "nb_venv_kernels",

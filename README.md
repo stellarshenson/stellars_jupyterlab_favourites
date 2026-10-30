@@ -18,7 +18,6 @@ pip install stellars_jupyterlab_favourites
 ### Stellars Metapackages
 
 - **[stellars_jupyterlab_extensions](https://pypi.org/project/stellars_jupyterlab_extensions/)** - All Stellars JupyterLab extensions (39 packages)
-- **[stellars_jupyterlab_fixes](https://pypi.org/project/stellars_jupyterlab_fixes/)** - All Stellars JupyterLab bug fixes (9 packages)
 
 ### Stellars Core
 
